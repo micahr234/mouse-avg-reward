@@ -30,7 +30,7 @@ Tests live under [`tests/`](tests/). If you add a feature, add or extend a test 
 
 ## Code style
 
-- Python 3.12+, type-annotated throughout.
+- Python 3.13+, type-annotated throughout.
 - Public API in `__init__.py`; implementation in `wrapper.py`.
 - Avoid silent fallbacks — if a precondition isn't met, raise a clear error.
 - Comments should explain *why*, not *what*.
