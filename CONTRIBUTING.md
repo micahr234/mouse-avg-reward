@@ -14,7 +14,7 @@ Contributions are welcome — bug reports, fixes, tests, and documentation impro
 ```bash
 git clone https://github.com/micahr234/mouse-avg-reward.git
 cd mouse-avg-reward
-source scripts/install.sh
+source install.sh
 ```
 
 This installs the package in editable mode with dev dependencies.

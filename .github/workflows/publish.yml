@@ -17,9 +17,9 @@ jobs:
       url: https://pypi.org/project/mouse-avg-reward/
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.13"
 
@@ -34,7 +34,7 @@ jobs:
           fi
 
       - name: Install build tools
-        run: pip install "build>=1.2" "twine>=6.2"
+        run: pip install "build>=1.6.1" "twine>=7.0.0"
 
       - name: Build
         run: python -m build

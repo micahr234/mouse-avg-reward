@@ -15,7 +15,7 @@ For development:
 ```bash
 git clone https://github.com/micahr234/mouse-avg-reward.git
 cd mouse-avg-reward
-source scripts/install.sh
+source install.sh
 ```
 
 ## Usage
