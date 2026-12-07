@@ -38,3 +38,16 @@ Tests live under [`tests/`](tests/). If you add a feature, add or extend a test 
 ## Questions
 
 Open a GitHub Discussion or issue.
+
+## GitHub releases
+
+Releases are identified by annotated GitHub tags. This repository does not
+publish packages to PyPI.
+
+1. Update `version` in `pyproject.toml` and the release notes in `CHANGELOG.md`.
+2. Run the project checks, build the distributions, and validate their metadata.
+3. Commit and push the reviewed changes to `main`.
+4. Create and push an annotated tag matching the package version (`vX.Y.Z`).
+
+Install a release from its GitHub tag, or clone the repository and use its
+installation script for development.

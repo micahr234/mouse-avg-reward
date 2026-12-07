@@ -7,7 +7,7 @@ Gymnasium wrapper that injects an episodic average-reward signal into `info` on 
 **Requirements:** Python 3.13+, Gymnasium ≥ 1.3.
 
 ```bash
-pip install mouse-avg-reward
+pip install "mouse-avg-reward @ git+https://github.com/micahr234/mouse-avg-reward.git@v0.1.0"
 ```
 
 For development:
